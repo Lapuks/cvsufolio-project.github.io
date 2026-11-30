@@ -6,6 +6,8 @@ A student portfolio maker for OJT and internship applications. Built with plain 
 - `index.html` – structure (Home, Build, Portfolio tabs + login/register dialog)
 - `styles.css` – responsive styles, 4 portfolio themes, print styles
 - `app.js` – tabs, accounts, guest mode, form validation, autosave, portfolio rendering
+- `effect.js` – themes, designs and animations
+- `themes.js` – dark and night mode
 
 ## How it works
 - **Guest mode (default):** no account needed; data is saved in this browser.
